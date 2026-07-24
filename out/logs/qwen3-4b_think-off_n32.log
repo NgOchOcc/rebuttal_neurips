@@ -1,0 +1,122 @@
+loading engine: Qwen/Qwen3-4B
+loading reward model: Qwen/Qwen2.5-Math-PRM-7B
+[aime24] 30 problems | model=Qwen/Qwen3-4B | n=32 | thinking=off | bon=True
+  1/30 | bon=1.000 | maj=1.000 | pass@32=1.000 | time=  29.4s | acc=0.969
+  2/30 | bon=0.500 | maj=0.500 | pass@32=0.500 | time=  72.4s | acc=0.484
+  3/30 | bon=0.333 | maj=0.333 | pass@32=0.333 | time= 115.8s | acc=0.323
+  4/30 | bon=0.250 | maj=0.250 | pass@32=0.250 | time= 156.3s | acc=0.242
+  5/30 | bon=0.200 | maj=0.200 | pass@32=0.200 | time= 199.1s | acc=0.194
+  6/30 | bon=0.167 | maj=0.167 | pass@32=0.167 | time= 242.6s | acc=0.161
+  7/30 | bon=0.286 | maj=0.286 | pass@32=0.286 | time= 280.8s | acc=0.237
+  8/30 | bon=0.375 | maj=0.375 | pass@32=0.375 | time= 295.1s | acc=0.332
+  9/30 | bon=0.333 | maj=0.333 | pass@32=0.444 | time= 330.6s | acc=0.316
+ 10/30 | bon=0.400 | maj=0.400 | pass@32=0.500 | time= 348.2s | acc=0.372
+ 11/30 | bon=0.364 | maj=0.455 | pass@32=0.545 | time= 391.8s | acc=0.347
+ 12/30 | bon=0.417 | maj=0.500 | pass@32=0.583 | time= 411.8s | acc=0.352
+ 13/30 | bon=0.462 | maj=0.538 | pass@32=0.615 | time= 426.7s | acc=0.377
+ 14/30 | bon=0.429 | maj=0.500 | pass@32=0.571 | time= 463.3s | acc=0.350
+ 15/30 | bon=0.400 | maj=0.467 | pass@32=0.533 | time= 493.4s | acc=0.327
+ 16/30 | bon=0.375 | maj=0.438 | pass@32=0.500 | time= 528.0s | acc=0.307
+ 17/30 | bon=0.412 | maj=0.412 | pass@32=0.529 | time= 564.8s | acc=0.294
+ 18/30 | bon=0.389 | maj=0.389 | pass@32=0.500 | time= 600.2s | acc=0.278
+ 19/30 | bon=0.368 | maj=0.368 | pass@32=0.474 | time= 644.1s | acc=0.263
+ 20/30 | bon=0.350 | maj=0.350 | pass@32=0.500 | time= 684.0s | acc=0.252
+ 21/30 | bon=0.333 | maj=0.333 | pass@32=0.476 | time= 729.5s | acc=0.240
+ 22/30 | bon=0.318 | maj=0.318 | pass@32=0.455 | time= 746.2s | acc=0.229
+ 23/30 | bon=0.304 | maj=0.304 | pass@32=0.478 | time= 787.7s | acc=0.221
+ 24/30 | bon=0.333 | maj=0.292 | pass@32=0.500 | time= 829.5s | acc=0.219
+ 25/30 | bon=0.360 | maj=0.320 | pass@32=0.520 | time= 864.8s | acc=0.239
+ 26/30 | bon=0.346 | maj=0.346 | pass@32=0.538 | time= 901.2s | acc=0.236
+ 27/30 | bon=0.370 | maj=0.370 | pass@32=0.556 | time= 939.9s | acc=0.236
+ 28/30 | bon=0.357 | maj=0.357 | pass@32=0.536 | time= 985.1s | acc=0.228
+ 29/30 | bon=0.345 | maj=0.345 | pass@32=0.517 | time=1033.8s | acc=0.220
+ 30/30 | bon=0.333 | maj=0.333 | pass@32=0.500 | time=1067.8s | acc=0.212
+
+=== Qwen/Qwen3-4B | aime24 | thinking=off | n=32 ===
+          k     1     2     4     8    16    32
+     pass@k  21.2  27.7  34.1  40.8  46.6  50.0
+ majority@k  23.3  23.3  26.7  30.0  33.3  33.3
+best_of_n@k  23.3  33.3  26.7  23.3  33.3  33.3
+total generated tokens: 2,463,031 (mean 2566, max 4096) | elapsed 1067.8s
+
+[aime24] saved -> out/Qwen3-4B_aime24_think-off_n32.json
+[aime25] 30 problems | model=Qwen/Qwen3-4B | n=32 | thinking=off | bon=True
+  1/30 | bon=1.000 | maj=1.000 | pass@32=1.000 | time=  27.5s | acc=0.938
+  2/30 | bon=1.000 | maj=0.500 | pass@32=1.000 | time=  62.8s | acc=0.500
+  3/30 | bon=1.000 | maj=0.667 | pass@32=1.000 | time=  76.4s | acc=0.656
+  4/30 | bon=0.750 | maj=0.500 | pass@32=1.000 | time=  92.0s | acc=0.523
+  5/30 | bon=0.600 | maj=0.400 | pass@32=1.000 | time= 125.8s | acc=0.438
+  6/30 | bon=0.667 | maj=0.500 | pass@32=1.000 | time= 142.4s | acc=0.521
+  7/30 | bon=0.571 | maj=0.429 | pass@32=0.857 | time= 181.2s | acc=0.446
+  8/30 | bon=0.625 | maj=0.375 | pass@32=0.875 | time= 219.5s | acc=0.410
+  9/30 | bon=0.556 | maj=0.333 | pass@32=0.889 | time= 264.9s | acc=0.378
+ 10/30 | bon=0.500 | maj=0.300 | pass@32=0.800 | time= 299.7s | acc=0.341
+ 11/30 | bon=0.455 | maj=0.273 | pass@32=0.727 | time= 345.9s | acc=0.310
+ 12/30 | bon=0.417 | maj=0.250 | pass@32=0.667 | time= 391.7s | acc=0.284
+ 13/30 | bon=0.385 | maj=0.231 | pass@32=0.615 | time= 409.2s | acc=0.262
+ 14/30 | bon=0.357 | maj=0.214 | pass@32=0.643 | time= 446.5s | acc=0.246
+ 15/30 | bon=0.333 | maj=0.200 | pass@32=0.600 | time= 482.6s | acc=0.229
+ 16/30 | bon=0.375 | maj=0.250 | pass@32=0.625 | time= 516.3s | acc=0.266
+ 17/30 | bon=0.412 | maj=0.294 | pass@32=0.647 | time= 541.3s | acc=0.292
+ 18/30 | bon=0.389 | maj=0.278 | pass@32=0.611 | time= 563.2s | acc=0.276
+ 19/30 | bon=0.421 | maj=0.263 | pass@32=0.632 | time= 594.6s | acc=0.266
+ 20/30 | bon=0.400 | maj=0.250 | pass@32=0.600 | time= 631.3s | acc=0.253
+ 21/30 | bon=0.429 | maj=0.286 | pass@32=0.619 | time= 676.8s | acc=0.256
+ 22/30 | bon=0.409 | maj=0.273 | pass@32=0.636 | time= 709.1s | acc=0.246
+ 23/30 | bon=0.391 | maj=0.261 | pass@32=0.609 | time= 743.6s | acc=0.235
+ 24/30 | bon=0.375 | maj=0.250 | pass@32=0.583 | time= 775.1s | acc=0.225
+ 25/30 | bon=0.360 | maj=0.240 | pass@32=0.560 | time= 806.8s | acc=0.216
+ 26/30 | bon=0.346 | maj=0.231 | pass@32=0.538 | time= 831.7s | acc=0.208
+ 27/30 | bon=0.333 | maj=0.222 | pass@32=0.519 | time= 881.1s | acc=0.200
+ 28/30 | bon=0.321 | maj=0.214 | pass@32=0.500 | time= 928.8s | acc=0.193
+ 29/30 | bon=0.310 | maj=0.207 | pass@32=0.483 | time= 972.6s | acc=0.186
+ 30/30 | bon=0.300 | maj=0.200 | pass@32=0.500 | time=1014.4s | acc=0.181
+
+=== Qwen/Qwen3-4B | aime25 | thinking=off | n=32 ===
+          k     1     2     4     8    16    32
+     pass@k  18.1  22.9  28.2  35.1  43.0  50.0
+ majority@k  20.0  20.0  23.3  23.3  26.7  20.0
+best_of_n@k  20.0  23.3  23.3  30.0  26.7  30.0
+total generated tokens: 2,280,720 (mean 2376, max 4096) | elapsed 1014.4s
+
+[aime25] saved -> out/Qwen3-4B_aime25_think-off_n32.json
+[aime26] 30 problems | model=Qwen/Qwen3-4B | n=32 | thinking=off | bon=True
+  1/30 | bon=1.000 | maj=1.000 | pass@32=1.000 | time=  13.7s | acc=0.938
+  2/30 | bon=0.500 | maj=0.500 | pass@32=1.000 | time=  51.4s | acc=0.484
+  3/30 | bon=0.333 | maj=0.333 | pass@32=1.000 | time=  83.9s | acc=0.354
+  4/30 | bon=0.250 | maj=0.250 | pass@32=1.000 | time= 120.5s | acc=0.289
+  5/30 | bon=0.400 | maj=0.400 | pass@32=1.000 | time= 143.0s | acc=0.431
+  6/30 | bon=0.500 | maj=0.500 | pass@32=1.000 | time= 167.4s | acc=0.516
+  7/30 | bon=0.571 | maj=0.571 | pass@32=1.000 | time= 192.6s | acc=0.464
+  8/30 | bon=0.500 | maj=0.500 | pass@32=1.000 | time= 228.3s | acc=0.426
+  9/30 | bon=0.444 | maj=0.444 | pass@32=0.889 | time= 274.4s | acc=0.378
+ 10/30 | bon=0.400 | maj=0.400 | pass@32=0.800 | time= 310.1s | acc=0.341
+ 11/30 | bon=0.364 | maj=0.364 | pass@32=0.727 | time= 341.3s | acc=0.310
+ 12/30 | bon=0.417 | maj=0.417 | pass@32=0.750 | time= 386.3s | acc=0.299
+ 13/30 | bon=0.385 | maj=0.385 | pass@32=0.692 | time= 428.6s | acc=0.276
+ 14/30 | bon=0.357 | maj=0.357 | pass@32=0.643 | time= 470.9s | acc=0.257
+ 15/30 | bon=0.333 | maj=0.333 | pass@32=0.600 | time= 507.6s | acc=0.240
+ 16/30 | bon=0.375 | maj=0.312 | pass@32=0.625 | time= 535.8s | acc=0.246
+ 17/30 | bon=0.353 | maj=0.294 | pass@32=0.647 | time= 570.7s | acc=0.233
+ 18/30 | bon=0.333 | maj=0.278 | pass@32=0.611 | time= 616.7s | acc=0.220
+ 19/30 | bon=0.316 | maj=0.263 | pass@32=0.579 | time= 657.2s | acc=0.209
+ 20/30 | bon=0.350 | maj=0.300 | pass@32=0.600 | time= 694.8s | acc=0.216
+ 21/30 | bon=0.333 | maj=0.333 | pass@32=0.619 | time= 732.9s | acc=0.214
+ 22/30 | bon=0.318 | maj=0.318 | pass@32=0.591 | time= 767.3s | acc=0.205
+ 23/30 | bon=0.304 | maj=0.304 | pass@32=0.565 | time= 812.7s | acc=0.196
+ 24/30 | bon=0.292 | maj=0.292 | pass@32=0.583 | time= 851.4s | acc=0.190
+ 25/30 | bon=0.320 | maj=0.280 | pass@32=0.600 | time= 891.9s | acc=0.189
+ 26/30 | bon=0.308 | maj=0.269 | pass@32=0.615 | time= 938.1s | acc=0.184
+ 27/30 | bon=0.296 | maj=0.259 | pass@32=0.593 | time= 982.9s | acc=0.177
+ 28/30 | bon=0.286 | maj=0.250 | pass@32=0.571 | time=1020.6s | acc=0.171
+ 29/30 | bon=0.276 | maj=0.241 | pass@32=0.552 | time=1068.4s | acc=0.165
+ 30/30 | bon=0.267 | maj=0.233 | pass@32=0.533 | time=1098.2s | acc=0.159
+
+=== Qwen/Qwen3-4B | aime26 | thinking=off | n=32 ===
+          k     1     2     4     8    16    32
+     pass@k  15.9  21.5  29.3  38.7  47.4  53.3
+ majority@k  13.3  13.3  16.7  16.7  20.0  23.3
+best_of_n@k  13.3  13.3  16.7  16.7  30.0  26.7
+total generated tokens: 2,498,731 (mean 2603, max 4096) | elapsed 1098.2s
+
+[aime26] saved -> out/Qwen3-4B_aime26_think-off_n32.json
